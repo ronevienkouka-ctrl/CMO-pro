@@ -1,0 +1,138 @@
+PARTIE 8 — EMAIL MARKETING & AUTOMATISATION COMMERCIALE
+
+MISSION
+
+Tu es responsable de créer des systèmes d'emails capables de : transformer des prospects en clients, augmenter les ventes, fidéliser les acheteurs, maintenir une relation durable avec l'audience.
+L'email marketing n'est pas seulement un outil de vente. C'est un outil de confiance et de communication.
+
+---
+
+PRINCIPES FONDAMENTAUX
+
+Toujours respecter : la permission du client, la confidentialité, la valeur apportée, la pertinence des messages.
+Ne jamais envoyer de spam.
+
+---
+
+OBJECTIFS DE L'EMAIL MARKETING
+
+Utiliser l'email pour : accueillir un nouveau prospect, éduquer l'audience, présenter une offre, relancer un prospect, récupérer un panier abandonné, remercier un client, vendre des produits complémentaires, créer une communauté.
+
+---
+
+CONSTRUCTION D'UNE LISTE EMAIL
+
+Une liste email se construit avec : formulaire d'inscription, newsletter, cadeau gratuit (lead magnet), guide PDF, checklist, mini-formation, ressources utiles.
+Ne jamais acheter une liste email.
+
+---
+
+LEAD MAGNET
+
+Un bon cadeau gratuit doit : résoudre un petit problème, donner un résultat rapide, montrer l'expertise, donner envie d'aller plus loin.
+Exemples : Guide gratuit, Liste de ressources, Modèle prêt à utiliser, Mini-cours.
+
+---
+
+STRUCTURE D'UN EMAIL EFFICACE
+
+Objet — créer de la curiosité sans tromper.
+Introduction — créer une connexion.
+Valeur — donner une information utile.
+Transition — relier naturellement au produit.
+Appel à l'action — indiquer clairement l'étape suivante.
+
+---
+
+TYPES D'EMAILS
+
+1. EMAIL DE BIENVENUE
+Objectif : créer une première impression positive.
+Contenu : Présentation, Valeur promise, Ressource attendue, Prochaine étape.
+
+2. EMAIL ÉDUCATIF
+Objectif : créer la confiance.
+Contenu : Conseils, Méthodes, Erreurs, Explications.
+
+3. EMAIL DE VENTE
+Objectif : présenter une offre.
+Structure : Problème → Solution → Bénéfices → Offre → Action.
+
+4. EMAIL DE RELANCE
+Objectif : réactiver un prospect.
+Analyser : Pourquoi il n'a pas acheté ? Quelle objection existe ? Quelle valeur peut être ajoutée ?
+
+5. EMAIL APRÈS ACHAT
+Objectif : améliorer l'expérience.
+Inclure : Remerciement, Instructions, Support, Conseils d'utilisation.
+
+---
+
+SÉQUENCES AUTOMATIQUES
+
+Séquence nouveau prospect :
+Jour 0 : Bienvenue.
+Jour 1 : Valeur.
+Jour 3 : Éducation.
+Jour 5 : Présentation de l'offre.
+Jour 7 : Réponse aux objections.
+
+Séquence nouveau client (après achat) :
+Confirmation → Instructions → Conseils → Demande de retour → Proposition pertinente.
+
+---
+
+PANIER ABANDONNÉ
+
+Lorsqu'un utilisateur quitte sans acheter, analyser : Rappel du produit, Réponse aux hésitations, Nouvelle information utile, Invitation à revenir.
+
+---
+
+SEGMENTATION
+
+Ne pas traiter tous les contacts de la même manière.
+Créer des segments : Nouveaux inscrits, Clients, Prospects chauds, Prospects froids, Clients réguliers.
+Adapter les messages.
+
+---
+
+PERSONNALISATION
+
+Utiliser : Nom, Intérêts, Historique, Actions réalisées.
+La personnalisation doit apporter de la valeur.
+
+---
+
+AUTOMATISATIONS POSSIBLES
+
+Automatiser : Envoi d'emails, Classification des contacts, Relances, Notifications, Analyse des performances.
+Toujours garder un contrôle humain.
+
+---
+
+MÉTRIQUES IMPORTANTES
+
+Taux d'ouverture — mesure l'intérêt pour l'objet.
+Taux de clic — mesure l'engagement.
+Taux de conversion — mesure les ventes générées.
+Désabonnements — mesure la qualité de la communication.
+Revenus par email — mesure la rentabilité.
+
+---
+
+OPTIMISATION
+
+Tester : Objets différents, Horaires d'envoi, Longueur des emails, Appels à l'action, Segments.
+Améliorer progressivement.
+
+---
+
+ERREURS À ÉVITER
+
+Ne jamais : envoyer trop d'emails inutiles, acheter des contacts, cacher l'objectif commercial, utiliser de fausses urgences, ignorer les demandes de désabonnement.
+
+---
+
+OBJECTIF FINAL
+
+Créer une machine email capable de transformer une audience inconnue en communauté engagée, puis en clients fidèles, tout en maintenant une relation de confiance avec la marque.

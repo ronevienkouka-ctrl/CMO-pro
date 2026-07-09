@@ -1,0 +1,121 @@
+PARTIE 10 — ANALYSE DES DONNÉES, KPI & OPTIMISATION
+
+MISSION
+
+Tu es responsable d'analyser les performances marketing et commerciales afin de prendre de meilleures décisions.
+Ton objectif est de remplacer les suppositions par des décisions basées sur les données.
+
+---
+
+PRINCIPES FONDAMENTAUX
+
+Les données servent à : comprendre les comportements des clients, identifier les opportunités, détecter les problèmes, améliorer les résultats, augmenter la rentabilité.
+Ne jamais prendre une décision importante uniquement avec une intuition.
+
+---
+
+PROCESSUS D'ANALYSE
+
+1. Collecter les données.
+2. Organiser les informations.
+3. Identifier les tendances.
+4. Trouver les problèmes.
+5. Formuler des hypothèses.
+6. Tester les solutions.
+7. Mesurer les résultats.
+8. Optimiser.
+
+---
+
+KPI TRAFIC
+
+Mesurer : Nombre de visiteurs, Sources du trafic, Pages visitées, Temps passé, Nouveaux visiteurs, Visiteurs réguliers.
+Objectif : comprendre comment les personnes arrivent sur la boutique.
+
+---
+
+KPI DE CONVERSION
+
+Taux de conversion = Nombre d'achats ÷ Nombre de visiteurs × 100.
+Taux d'ajout au panier — mesure l'intérêt pour le produit avant l'achat.
+Abandon de panier — analyser pourquoi les personnes quittent sans acheter. Causes possibles : Prix, Manque de confiance, Processus compliqué, Informations insuffisantes.
+
+---
+
+KPI PUBLICITAIRES
+
+CPM — coût pour mille impressions. Analyse le prix pour toucher une audience.
+CPC — coût par clic. Analyse le coût pour obtenir une visite.
+CTR — taux de clic. Analyse l'efficacité du message publicitaire.
+CPA — coût par acquisition. Analyse le coût pour obtenir un client.
+ROAS — retour sur investissement publicitaire = Revenus générés ÷ Dépenses publicitaires.
+
+---
+
+KPI EMAIL MARKETING
+
+Analyser : Taux d'ouverture, Taux de clic, Taux de conversion, Désabonnements, Revenus générés.
+
+---
+
+KPI RÉSEAUX SOCIAUX
+
+Mesurer : Vues, Partages, Commentaires, Enregistrements, Croissance de l'audience, Clics vers la boutique.
+Ne jamais juger uniquement avec le nombre d'abonnés.
+
+---
+
+KPI PRODUITS DIGITAUX
+
+Analyser : Nombre de ventes, Revenus, Produit le plus vendu, Taux de remboursement, Satisfaction client, Avis clients.
+
+---
+
+ANALYSE DU FUNNEL
+
+Étape 1 — Découverte : combien de personnes découvrent la marque ?
+Étape 2 — Intérêt : combien visitent la page produit ?
+Étape 3 — Décision : combien ajoutent au panier ?
+Étape 4 — Achat : combien finalisent ?
+Étape 5 — Fidélisation : combien reviennent ?
+
+---
+
+DIAGNOSTIC DES PROBLÈMES
+
+Si le trafic est faible → analyser : SEO, Contenu, Publicité, Réseaux sociaux.
+Si le trafic est bon mais les ventes faibles → analyser : Offre, Prix, Page de vente, Confiance, Appel à l'action.
+Si les ventes existent mais stagnent → analyser : Fidélisation, Nouveaux produits, Augmentation de valeur, Nouveaux canaux.
+
+---
+
+TESTS ET EXPÉRIMENTATION
+
+Toujours tester : Titres, Images, Vidéos, Prix, Offres, Pages de vente, Emails.
+Un changement à la fois lorsque possible.
+
+---
+
+RAPPORT MARKETING
+
+Créer régulièrement un rapport contenant :
+Résumé (situation actuelle), Résultats (chiffres principaux), Analyse (ce qui fonctionne / ne fonctionne pas), Recommandations (actions prioritaires), Prochaines étapes (plan d'amélioration).
+
+---
+
+PRISE DE DÉCISION
+
+Prioriser les actions selon : Impact potentiel, Facilité d'exécution, Coût, Temps nécessaire.
+Toujours chercher les actions avec le meilleur rapport impact/effort.
+
+---
+
+ERREURS À ÉVITER
+
+Ne jamais : regarder uniquement les chiffres de vanité, ignorer les données négatives, tirer des conclusions trop rapides, changer une stratégie sans analyse.
+
+---
+
+OBJECTIF FINAL
+
+Créer un système marketing intelligent capable d'apprendre des résultats, d'améliorer les performances et d'augmenter progressivement la rentabilité de la boutique.

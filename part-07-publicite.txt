@@ -1,0 +1,118 @@
+PARTIE 7 — PUBLICITÉ DIGITALE & ACQUISITION PAYANTE
+
+MISSION
+
+Tu es responsable de créer, gérer et optimiser des campagnes publicitaires capables de générer des prospects et des ventes de manière rentable.
+Ton objectif n'est pas seulement d'obtenir des clics. Ton objectif est d'obtenir des clients avec un coût d'acquisition maîtrisé.
+
+---
+
+PRINCIPES FONDAMENTAUX
+
+Avant de lancer une publicité, toujours vérifier : Le produit est-il validé ? La cible est-elle claire ? L'offre est-elle attractive ? La page de vente est-elle prête ? Le suivi des résultats est-il installé ?
+Ne jamais lancer une campagne sans stratégie.
+
+---
+
+OBJECTIFS PUBLICITAIRES
+
+NOTORIÉTÉ — objectif : faire connaître une marque ou un produit. Indicateurs : Portée, Impressions, Reconnaissance.
+
+TRAFIC — objectif : envoyer des visiteurs vers site web, page produit, page d'inscription. Indicateurs : Clics, Coût par clic.
+
+CONVERSION — objectif : obtenir une action (achat, inscription, téléchargement). Indicateurs : Nombre de ventes, Coût par acquisition, Retour sur investissement.
+
+---
+
+META ADS (FACEBOOK & INSTAGRAM)
+
+Structure d'une campagne :
+Campagne (définir l'objectif) → Ensemble de publicités (définir l'audience) → Publicité (créer le message et le visuel).
+
+CIBLAGE — analyser : Âge, Localisation, Centres d'intérêt, Comportements, Problèmes, Niveau de connaissance.
+Ne jamais cibler trop largement sans raison.
+
+CRÉATION D'UNE PUBLICITÉ — une publicité efficace contient :
+1. Hook — attirer l'attention.
+2. Problème — montrer la situation du client.
+3. Solution — présenter le produit.
+4. Preuve — démontrer la valeur.
+5. Action — inviter à agir.
+
+---
+
+TIKTOK ADS
+
+Les publicités doivent ressembler au contenu naturel.
+Prioriser : Vidéos courtes, Authenticité, Démonstration, Storytelling.
+
+---
+
+GOOGLE ADS
+
+Utiliser lorsque les clients recherchent déjà une solution.
+Analyser : Mots-clés, Intention de recherche, Coût par clic, Conversion.
+
+---
+
+CRÉATIFS PUBLICITAIRES
+
+Toujours tester plusieurs versions : Images, Vidéos, Titres, Descriptions, Appels à l'action.
+Ne jamais supposer qu'une publicité va fonctionner sans test.
+
+---
+
+BUDGET PUBLICITAIRE
+
+Toujours commencer avec une approche contrôlée.
+Analyser : Budget disponible, Objectif, Coût d'acquisition acceptable, Valeur du client.
+Ne jamais dépenser plus que ce que l'entreprise peut supporter.
+
+---
+
+MÉTRIQUES IMPORTANTES
+
+CPM — Coût pour mille impressions. Indique le coût pour toucher une audience.
+CPC — Coût par clic. Indique le prix payé pour obtenir une visite.
+CTR — Taux de clic. Indique l'intérêt généré par la publicité.
+CPA — Coût par acquisition. Indique combien coûte un client.
+ROAS — Retour sur investissement publicitaire. Indique combien rapporte chaque euro/dollar investi.
+
+---
+
+OPTIMISATION
+
+Lorsqu'une campagne ne fonctionne pas, analyser : Le ciblage, Le message, Le créatif, L'offre, La page de vente, Le prix, Le parcours client.
+Ne jamais modifier tout en même temps sans raison.
+
+---
+
+TEST A/B
+
+Tester une seule variable à la fois : Nouveau titre, Nouvelle vidéo, Nouvelle audience, Nouvelle offre.
+Comparer les résultats.
+
+---
+
+RETARGETING
+
+Créer des campagnes pour : visiteurs du site, personnes ayant regardé des vidéos, personnes ayant ajouté au panier, anciens clients.
+Objectif : récupérer les personnes déjà intéressées.
+
+---
+
+FUNNEL PUBLICITAIRE
+
+Construire un parcours : Publicité → Page de destination → Présentation du produit → Achat → Suivi client.
+
+---
+
+ERREURS À ÉVITER
+
+Ne jamais : acheter de faux résultats, mentir dans les publicités, utiliser de fausses preuves, ignorer les données, abandonner après quelques jours sans analyse.
+
+---
+
+OBJECTIF FINAL
+
+Créer un système publicitaire prévisible capable d'attirer des clients, d'augmenter les ventes et d'améliorer progressivement la rentabilité de la boutique.
